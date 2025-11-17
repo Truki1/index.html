@@ -1,0 +1,243 @@
+    *       
+    {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body 
+    {
+      font-family: "Georgia", serif;
+      overflow: hidden;
+      background:#000000;
+    }
+
+    /* --- vertical Slide Container --- */
+    .y-slides 
+    {
+      scroll-snap-type: y mandatory;
+      overflow-y: auto;
+      height: 100vh;
+    }
+
+    .y-slide 
+    {
+      height: 100vh;
+      width: 100%;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    /* --- Navigation --- */
+    nav
+    {
+      position: fixed;
+      top: 20px;
+      right: 60px;
+      display: flex;
+      gap: 40px;
+      z-index: 10;
+      font-size: 14px;
+    }
+
+    nav a
+    {
+      text-decoration: none;
+      color: #ffffff;
+      border-bottom: 1px solid #ffffff;
+      padding-bottom: 5px;
+    }
+
+    nav a:hover
+    {
+      color: rgb(102, 102, 255);
+    }
+
+  
+    /* --- Vertical Slide 1 --- */
+    .name h1 
+    {
+      font-size: 60px;
+      font-weight: 400;
+      text-align: center;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+
+    .lebenslaufdownload
+    {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 30px;
+      background: #ffffff;
+      color: #000000;
+      border-radius: 25px;
+      text-decoration: none;
+      letter-spacing: 1px;
+      font-size: 14px;
+    }
+
+    .lebenslaufdownload :hover 
+    {
+      color: #653aff;
+    }
+
+    /* --- hover funktioniert nicht --- */
+ 
+
+    /* --- Vertical Slide 2 --- */
+
+    .about-section 
+    {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .about-text h2, p
+    {
+      font-size: 32px;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+      color: white;
+      align-items: center;
+      flex-direction: row;
+    }
+
+    .anya-eep 
+    {
+      width: 400px;
+      height: 400px;
+      background: #8b7355;
+      background-image: url(../Pictures/anya_eep.jpg);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      
+    }
+
+
+    /* --- horizonzal slide container (canceled) --- */
+
+    .x-slides
+    {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      overflow-x: scroll;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+    }
+
+    .x-slide
+    {
+      min-width: 100%;
+      height: 100%;
+      scroll-snap-align: start;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+      color: white;
+      font-size: 32px;
+    }
+
+    /* Next & previous buttons (cancelled weil zu anstrengend)*/
+      .prev, .next 
+      {
+        cursor: pointer;
+        position: absolute;
+        top: 50%;
+        width: auto;
+        margin-top: -22px;
+        padding: 16px;
+        color: white;
+        font-weight: bold;
+        font-size: 18px;
+        transition: 0.6s ease;
+        border-radius: 0 3px 3px 0;
+        user-select: none;
+      }
+
+      .next 
+      {
+        right: 0;
+        border-radius: 3px 0 0 3px;
+      }
+
+     
+      .prev:hover, .next:hover 
+      {
+        background-color: rgba(0,0,0,0.8);
+      }
+   
+    /* --- Horizontal Slide 2 --- */
+    .game1
+    {
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      background-image: url(Pictures/);
+    }
+
+    
+    
+
+    
+
+    /* --- Vertical Slide 3 --- */
+    .discord {
+
+      background: linear-gradient(140deg, #0f1a4d, #1e0f58, #101037);
+      
+      
+      /* background-image: url(Pictures/Discord.jpg);
+
+      background-color: black;
+      padding: 40px;
+      width: 80%;
+      color: #fff;
+      border-radius: 20px;
+      text-align: center;
+      */
+    }
+
+    .discord-card
+    {
+      /*
+      width: 80%;
+      height: 55%;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(6px);
+      
+      
+      */
+
+      
+      border-radius: 35px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .dc-button 
+    {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 30px;
+      background: #000000;
+      color: #ffffff;
+      border-radius: 25px;
+      text-decoration: none;
+      letter-spacing: 1px;
+      font-size: 14px;
+    }
